@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #363232;
+}
+
+.wrapper {
+    margin-inline: auto;
+    width: 35%;
+    margin-top: 5rem;
+}
+
+.naslov {
+    color: #E89823;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.opis {
+    color: #DDD;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+form {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+form input {
+    flex-grow: 1;
+    border: #E89823 2px solid;
+    border-radius: 5px;
+    background-color: #5E5D5D;
+    padding: 0.5rem 1rem;
+    font-size: 100%;
+    color: #FFF;
+}
+
+form button {
+    border: #E89823 2px solid;
+    border-radius: 5px;
+    background-color: #E89823;
+    padding: 0.5rem 1rem;
+    font-size: 100%;
+    color: #FFF;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+span {
+    display: inline-block;
+    margin-top: 0.75rem;
+    color: red;
+    font-weight: bold;
+}
+
+.info {
+    color: #DDD;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+a {
+    color: #E89823;
+    font-weight: bold;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+hr {
+    border: 0.5px solid gray;
+}
