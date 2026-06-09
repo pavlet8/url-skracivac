@@ -1,6 +1,6 @@
 # Za sta sluzi sajt
 
-**Sajt sluzi za skracivanje linkova (URL Shortener)**
+**Sajt sluzi za skracivanje linkova (URL Shortener)**  
 Korisnik unese neki link u polje za unos teksta i klikne na dugme 'Skrati'.
 Nakon toga ce sajt generisati novi link i prikazati ga korisniku.
 Klikom na taj novi link korisnik ce biti preusmeren na originalni link koji je prvobitno unesen.
